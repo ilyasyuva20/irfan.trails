@@ -55,7 +55,7 @@ const Hero = () => {
                         textShadow: '0 0 20px rgba(0,0,0,0.8)'
                     }}
                 >
-                    <span style={{ color: 'transparent', WebkitTextStroke: '2px var(--text-primary)' }}>MOTOSPORTS</span> <br />
+                    <span style={{ color: 'transparent', WebkitTextStroke: '2px var(--accent-color)' }}>MOTOSPORTS</span> <br />
                     <span style={{ color: 'transparent', WebkitTextStroke: '2px var(--text-primary)' }}>HOUSE</span>
                 </motion.h1>
 
@@ -117,6 +117,15 @@ const Hero = () => {
                     .desktop-only { display: none; }
                     .hero-background {
                         background-position: center top;
+                    }
+                    /* Start the content just below the logo instead of centring it */
+                    #hero {
+                        justify-content: flex-start !important;
+                        padding-top: 112px;
+                    }
+                    #hero > .container {
+                        margin-top: 0 !important;
+                        padding-top: 1.5rem !important;
                     }
                 }
             `}</style>
