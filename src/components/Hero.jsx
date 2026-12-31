@@ -55,7 +55,7 @@ const Hero = () => {
                         textShadow: '0 0 20px rgba(0,0,0,0.8)'
                     }}
                 >
-                    <span style={{ color: 'transparent', WebkitTextStroke: '2px var(--accent-color)' }}>MOTOSPORTS</span> <br />
+                    <span style={{ color: 'transparent', WebkitTextStroke: '2px var(--text-primary)' }}>MOTOSPORTS</span> <br />
                     <span style={{ color: 'transparent', WebkitTextStroke: '2px var(--text-primary)' }}>HOUSE</span>
                 </motion.h1>
 
