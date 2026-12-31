@@ -128,7 +128,7 @@ const Contact = () => {
                                 padding: '1.2rem',
                                 background: 'var(--accent-color)',
                                 border: 'none',
-                                color: '#000',
+                                color: 'var(--on-accent)',
                                 fontWeight: 'bold',
                                 textTransform: 'uppercase',
                                 letterSpacing: '2px',

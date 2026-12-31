@@ -1,15 +1,17 @@
 :root {
     /* Colors */
-    --bg-primary: #0B172A;
-    --bg-secondary: #1D3557;
-    --bg-tertiary: #334155;
+    --bg-primary: #0A0A0A;
+    --bg-secondary: #141414;
+    --bg-tertiary: #1F1F1F;
 
-    --text-primary: #F8FAFC;
-    --text-secondary: #94A3B8;
-    --text-muted: #64748B;
+    --text-primary: #FFFFFF;
+    --text-secondary: #B8B8B8;
+    --text-muted: #8C8C8C;
 
-    --accent-color: #FFB400;
-    --accent-hover: #FFC800;
+    --accent-color: #D2232A; /* red of the logo */
+    --accent-hover: #E63A40;
+    --accent-text: #F04A50; /* lighter red, for small text on dark backgrounds */
+    --on-accent: #FFFFFF; /* text and icons on top of the accent colour */
 
     /* Typography */
     --font-family-body: 'Montserrat', sans-serif;

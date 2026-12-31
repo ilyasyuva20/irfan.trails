@@ -221,7 +221,7 @@ const Events = () => {
                             onClick={() => setFilter(cat)}
                             style={{
                                 background: filter === cat ? 'var(--accent-color)' : 'transparent',
-                                color: filter === cat ? '#000' : 'var(--text-secondary)',
+                                color: filter === cat ? 'var(--on-accent)' : 'var(--text-secondary)',
                                 border: '1px solid var(--accent-color)',
                                 padding: '0.5rem 1.5rem',
                                 cursor: 'pointer',
@@ -305,7 +305,7 @@ const EventCard = ({ event, onClick }) => (
                 fontWeight: 'bold',
                 textTransform: 'uppercase',
                 background: event.type === 'upcoming' ? 'var(--accent-color)' : '#25D366',
-                color: event.type === 'upcoming' ? '#000' : '#fff'
+                color: event.type === 'upcoming' ? 'var(--on-accent)' : '#fff'
             }}>
                 {event.type}
             </div>
@@ -434,7 +434,7 @@ const EventModal = ({ event, onClose }) => (
                                 <FaTrophy color="var(--accent-color)" />
                                 <div>
                                     <p style={{ fontSize: '0.7rem', color: 'var(--text-muted)' }}>PRIZE MONEY</p>
-                                    <p style={{ fontWeight: 'bold', fontSize: '0.9rem', color: 'var(--accent-color)' }}>{event.prizeMoney}</p>
+                                    <p style={{ fontWeight: 'bold', fontSize: '0.9rem', color: 'var(--accent-text)' }}>{event.prizeMoney}</p>
                                 </div>
                             </div>
                         )}
@@ -443,7 +443,7 @@ const EventModal = ({ event, onClose }) => (
                                 <FaTag color="var(--accent-color)" />
                                 <div>
                                     <p style={{ fontSize: '0.7rem', color: 'var(--text-muted)' }}>REGISTRATION FEE</p>
-                                    <p style={{ fontWeight: 'bold', fontSize: '0.9rem', color: 'var(--accent-color)' }}>{event.price}</p>
+                                    <p style={{ fontWeight: 'bold', fontSize: '0.9rem', color: 'var(--accent-text)' }}>{event.price}</p>
                                 </div>
                             </div>
                         )}
@@ -467,7 +467,7 @@ const EventModal = ({ event, onClose }) => (
                             style={{
                                 display: 'inline-block',
                                 background: event.registrationUrl ? 'var(--accent-color)' : 'var(--text-muted)',
-                                color: event.registrationUrl ? '#000' : 'var(--bg-secondary)',
+                                color: event.registrationUrl ? 'var(--on-accent)' : 'var(--bg-secondary)',
                                 padding: '1rem 2.5rem',
                                 borderRadius: '4px',
                                 fontWeight: 'bold',
@@ -475,7 +475,7 @@ const EventModal = ({ event, onClose }) => (
                                 textTransform: 'uppercase',
                                 letterSpacing: '2px',
                                 marginBottom: '2.5rem',
-                                boxShadow: event.registrationUrl ? '0 10px 20px rgba(255,180,0,0.2)' : 'none',
+                                boxShadow: event.registrationUrl ? '0 10px 20px rgba(210,35,42,0.25)' : 'none',
                                 cursor: event.registrationUrl ? 'pointer' : 'not-allowed',
                                 opacity: event.registrationUrl ? 1 : 0.7
                             }}

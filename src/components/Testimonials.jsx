@@ -97,7 +97,7 @@ const Testimonials = () => {
                                     marginLeft: '4rem',
                                     border: '3px solid var(--bg-secondary)'
                                 }}>
-                                    <FaQuoteLeft size={10} color="#000" />
+                                    <FaQuoteLeft size={10} color="var(--on-accent)" />
                                 </div>
                             </div>
 
@@ -112,7 +112,7 @@ const Testimonials = () => {
                             </div>
 
                             <h4 style={{ fontSize: 'clamp(1.2rem, 4vw, 1.5rem)', marginBottom: '0.2rem', color: 'var(--text-primary)' }}>{testimonials[currentIndex].name}</h4>
-                            <p style={{ color: 'var(--accent-color)', fontSize: '0.85rem', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: '1px' }}>{testimonials[currentIndex].role}</p>
+                            <p style={{ color: 'var(--accent-text)', fontSize: '0.85rem', fontWeight: 'bold', textTransform: 'uppercase', letterSpacing: '1px' }}>{testimonials[currentIndex].role}</p>
                         </motion.div>
                     </AnimatePresence>
 
@@ -132,7 +132,7 @@ const Testimonials = () => {
                                 alignItems: 'center',
                                 justifyContent: 'center'
                             }}
-                            onMouseEnter={(e) => { e.currentTarget.style.background = 'var(--accent-color)'; e.currentTarget.style.border = '1px solid var(--accent-color)'; e.currentTarget.style.color = '#000'; }}
+                            onMouseEnter={(e) => { e.currentTarget.style.background = 'var(--accent-color)'; e.currentTarget.style.border = '1px solid var(--accent-color)'; e.currentTarget.style.color = 'var(--on-accent)'; }}
                             onMouseLeave={(e) => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.border = '1px solid var(--text-secondary)'; e.currentTarget.style.color = 'var(--text-primary)'; }}
                         >
                             &lt;
@@ -152,7 +152,7 @@ const Testimonials = () => {
                                 alignItems: 'center',
                                 justifyContent: 'center'
                             }}
-                            onMouseEnter={(e) => { e.currentTarget.style.background = 'var(--accent-color)'; e.currentTarget.style.border = '1px solid var(--accent-color)'; e.currentTarget.style.color = '#000'; }}
+                            onMouseEnter={(e) => { e.currentTarget.style.background = 'var(--accent-color)'; e.currentTarget.style.border = '1px solid var(--accent-color)'; e.currentTarget.style.color = 'var(--on-accent)'; }}
                             onMouseLeave={(e) => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.border = '1px solid var(--text-secondary)'; e.currentTarget.style.color = 'var(--text-primary)'; }}
                         >
                             &gt;

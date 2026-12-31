@@ -55,7 +55,7 @@ const Portfolio = () => {
                                 borderRadius: '30px',
                                 border: `1px solid ${filter === cat ? 'var(--accent-color)' : 'rgba(255,255,255,0.2)'}`,
                                 background: filter === cat ? 'var(--accent-color)' : 'transparent',
-                                color: filter === cat ? '#000' : '#fff',
+                                color: filter === cat ? 'var(--on-accent)' : '#fff',
                                 cursor: 'pointer',
                                 transition: 'all 0.3s ease',
                                 fontWeight: 'bold',
@@ -201,7 +201,7 @@ const Portfolio = () => {
                             }}
                             onMouseOver={(e) => {
                                 e.currentTarget.style.background = 'var(--accent-color)';
-                                e.currentTarget.style.color = '#000';
+                                e.currentTarget.style.color = 'var(--on-accent)';
                             }}
                             onMouseOut={(e) => {
                                 e.currentTarget.style.background = 'rgba(255,255,255,0.1)';

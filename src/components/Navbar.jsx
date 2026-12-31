@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaInstagram, FaWhatsapp, FaBars, FaTimes } from 'react-icons/fa';
-import logo from '../assets/logo.png';
+import logo from '../assets/logo-trails-white.png';
 import '../styles/global.css';
 
 const Navbar = () => {
@@ -49,12 +49,11 @@ const Navbar = () => {
             <div className="logo">
                 <img
                     src={logo}
-                    alt="Irfan Trails"
+                    alt="Trails"
                     style={{
-                        height: isScrolled ? '50px' : '70px',
+                        height: isScrolled ? '26px' : '34px',
                         width: 'auto',
-                        transition: 'all 0.3s ease',
-                        filter: 'drop-shadow(0 0 15px rgba(255,180,0,0.3))'
+                        transition: 'all 0.3s ease'
                     }}
                 />
             </div>

@@ -109,7 +109,7 @@ Please confirm my order and share payment details!`;
                 left: 0,
                 width: '100%',
                 height: '1px',
-                background: 'linear-gradient(90deg, transparent, rgba(255,180,0,0.3), transparent)'
+                background: 'linear-gradient(90deg, transparent, rgba(210,35,42,0.4), transparent)'
             }}></div>
 
             <div className="container">
@@ -119,7 +119,7 @@ Please confirm my order and share payment details!`;
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         style={{
-                            color: 'var(--accent-color)',
+                            color: 'var(--accent-text)',
                             fontSize: '0.9rem',
                             fontWeight: '600',
                             letterSpacing: '3px',
@@ -279,7 +279,7 @@ Please confirm my order and share payment details!`;
                                     transform: 'translateX(-50%)',
                                     background: 'rgba(0,0,0,0.7)',
                                     backdropFilter: 'blur(5px)',
-                                    color: 'var(--accent-color)',
+                                    color: 'var(--accent-text)',
                                     padding: '4px 12px',
                                     borderRadius: '20px',
                                     fontSize: '0.75rem',
@@ -303,7 +303,7 @@ Please confirm my order and share payment details!`;
                                         border: '1px solid',
                                         borderColor: view === 'front' ? 'var(--accent-color)' : 'rgba(255,255,255,0.2)',
                                         background: view === 'front' ? 'var(--accent-color)' : 'transparent',
-                                        color: view === 'front' ? '#000' : '#fff',
+                                        color: view === 'front' ? 'var(--on-accent)' : '#fff',
                                         fontFamily: 'var(--font-family-heading)',
                                         fontSize: '0.85rem',
                                         fontWeight: '600',
@@ -321,7 +321,7 @@ Please confirm my order and share payment details!`;
                                         border: '1px solid',
                                         borderColor: view === 'back' ? 'var(--accent-color)' : 'rgba(255,255,255,0.2)',
                                         background: view === 'back' ? 'var(--accent-color)' : 'transparent',
-                                        color: view === 'back' ? '#000' : '#fff',
+                                        color: view === 'back' ? 'var(--on-accent)' : '#fff',
                                         fontFamily: 'var(--font-family-heading)',
                                         fontSize: '0.85rem',
                                         fontWeight: '600',
@@ -548,7 +548,7 @@ Please confirm my order and share payment details!`;
                                         style={{
                                             background: 'transparent',
                                             border: 'none',
-                                            color: 'var(--accent-color)',
+                                            color: 'var(--accent-text)',
                                             fontSize: '0.8rem',
                                             display: 'flex',
                                             alignItems: 'center',
@@ -573,7 +573,7 @@ Please confirm my order and share payment details!`;
                                                 justifyContent: 'center',
                                                 borderRadius: '6px',
                                                 background: size === s ? 'var(--accent-color)' : 'var(--bg-primary)',
-                                                color: size === s ? '#000' : '#fff',
+                                                color: size === s ? 'var(--on-accent)' : '#fff',
                                                 border: `1px solid ${size === s ? 'var(--accent-color)' : 'rgba(255,255,255,0.1)'}`,
                                                 fontWeight: '700',
                                                 fontSize: '0.9rem',
@@ -776,7 +776,7 @@ Please confirm my order and share payment details!`;
                                     style={{
                                         padding: '0.5rem 1.5rem',
                                         background: 'var(--accent-color)',
-                                        color: '#000',
+                                        color: 'var(--on-accent)',
                                         border: 'none',
                                         borderRadius: '4px',
                                         fontWeight: '600',

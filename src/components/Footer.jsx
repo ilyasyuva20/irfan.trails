@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaInstagram, FaWhatsapp, FaEnvelope, FaMapMarkerAlt, FaFacebookF, FaPhoneAlt } from 'react-icons/fa';
-import logo from '../assets/logo.png';
+import logo from '../assets/logo-trails-white.png';
 
 const Footer = () => {
     const currentYear = new Date().getFullYear();
@@ -13,8 +13,8 @@ const Footer = () => {
                 <div>
                     <img
                         src={logo}
-                        alt="Irfan Trails"
-                        style={{ height: '80px', width: 'auto', marginBottom: '1.5rem', filter: 'drop-shadow(0 0 10px rgba(255,180,0,0.2))' }}
+                        alt="Trails"
+                        style={{ height: '36px', width: 'auto', marginBottom: '1.5rem' }}
                     />
                     <p style={{ color: 'var(--text-secondary)', lineHeight: '1.8', marginBottom: '2rem', fontSize: '0.95rem' }}>
                         Curating the finest off-road and adventure motorcycling experiences. Master the terrain with us.
@@ -91,7 +91,7 @@ const SocialIcon = ({ icon, href }) => (
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        whileHover={{ y: -5, backgroundColor: 'var(--accent-color)', color: '#000' }}
+        whileHover={{ y: -5, backgroundColor: 'var(--accent-color)', color: '#FFFFFF' }}
         style={{
             width: '40px',
             height: '40px',

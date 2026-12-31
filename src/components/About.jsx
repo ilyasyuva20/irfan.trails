@@ -11,7 +11,7 @@ const About = () => {
                     viewport={{ once: true }}
                     transition={{ duration: 0.8 }}
                 >
-                    <h2 style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)', marginBottom: '1.5rem', color: 'rgba(255,255,255,0.1)' }}>WHO WE ARE</h2>
+                    <h2 style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)', marginBottom: '1.5rem', color: 'rgba(255,255,255,0.18)' }}>WHO WE ARE</h2>
                     <div style={{ width: '80px', height: '4px', background: 'var(--accent-color)', marginBottom: '2rem' }}></div>
                 </motion.div>
 

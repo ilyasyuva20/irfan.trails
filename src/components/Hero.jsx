@@ -29,7 +29,7 @@ const Hero = () => {
                     left: 0,
                     width: '100%',
                     height: '120%', // Taller for parallax
-                    backgroundImage: `linear-gradient(rgba(0, 5, 20, 0.6), rgba(0, 5, 20, 0.7)), url(${bgImage})`,
+                    backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url(${bgImage})`,
                     y: y1,
                     zIndex: 0,
                 }}
@@ -55,7 +55,7 @@ const Hero = () => {
                         textShadow: '0 0 20px rgba(0,0,0,0.8)'
                     }}
                 >
-                    MOTOSPORTS <br />
+                    <span style={{ color: 'var(--accent-color)' }}>MOTOSPORTS</span> <br />
                     <span style={{ color: 'transparent', WebkitTextStroke: '2px var(--text-primary)' }}>HOUSE</span>
                 </motion.h1>
 
@@ -88,17 +88,17 @@ const Hero = () => {
                         color: 'var(--text-primary)',
                         textTransform: 'uppercase',
                         letterSpacing: '2px',
-                        background: 'rgba(255, 180, 0, 0.1)',
+                        background: 'rgba(210, 35, 42, 0.2)',
                         backdropFilter: 'blur(5px)',
                         transition: 'all 0.3s ease',
                         display: 'inline-block'
                     }}
                         onMouseEnter={(e) => {
                             e.target.style.background = 'var(--accent-color)';
-                            e.target.style.color = '#000';
+                            e.target.style.color = 'var(--on-accent)';
                         }}
                         onMouseLeave={(e) => {
-                            e.target.style.background = 'rgba(255, 180, 0, 0.1)';
+                            e.target.style.background = 'rgba(210, 35, 42, 0.2)';
                             e.target.style.color = 'var(--text-primary)';
                         }}
                     >

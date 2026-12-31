@@ -57,7 +57,7 @@ img {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: var(--bg-tertiary);
+    background: #3A3A3A;
     border-radius: 4px;
 }
 
